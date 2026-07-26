@@ -1,9 +1,13 @@
 datasets>=2.18,<5
+easyocr>=1.7,<2
 matplotlib>=3.8,<4
 numpy>=1.24,<3
 opencv-python>=4.8,<5
+pandas>=2.0,<3
 Pillow>=10,<12
 pyrealsense2>=2.54,<3
 pytest>=8,<10
+streamlit>=1.40,<2
 torch>=2.2,<3
+transformers>=4.40,<5
 ultralytics>=8.3,<9

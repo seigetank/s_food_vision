@@ -1,7 +1,16 @@
 .venv/
+.venv-week4/
 __pycache__/
 *.pyc
 *.pt
 runs/
 datasets/week3_yolo_sample/coco8/
 datasets/week3_yolo_sample/data_runtime.yaml
+datasets/week4_mahjong_tile_detection/
+datasets/week4_mahjong_multiclass_detection/
+outputs/week4_cache/
+data/mahjong_templates/*/*.png
+data/mahjong_reference/
+outputs/week4_auto/
+Ultralytics/
+tmp/
